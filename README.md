@@ -12,3 +12,4 @@ I am learning Git and GitHub.
 
 This is my second GitHub experiment.
 
+Changes made by collaborator.
